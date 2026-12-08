@@ -1,0 +1,7 @@
+             Generating test runner configuration 'geo3-d-test-library' for 'library' (library).
+    Starting Performing "unittest" build using dmd-2.112.1 for x86_64.
+    Building euclid-core-d 0.1.2: building configuration [library]
+    Building geo3-d ~master: building configuration [geo3-d-test-library]
+     Linking geo3-d-test-library
+     Running geo3-d-test-library 
+21 modules passed unittests

@@ -1,0 +1,55 @@
+{
+  "base": "a8a834fc61de9e521d57fbc53424eddef38df309",
+  "dub": "DUB version 1.40.0, built on Mar 31 2025",
+  "source_sha256": {
+    "source/geo3/bounding_box.d": "d6b80391dcf3cca2047e32eeea111fc9d9b2a5da702d8e8141b98b1a154829e5",
+    "source/geo3/bounds.d": "d6ee6ba7c84755a2c71f2cdedf0f4f1f9efd9be25c55078d324dd446d588a737",
+    "source/geo3/convert.d": "50379727e6ce8ad68f6ed00a96d88419221c8b8cd8f9f8e74332aad8c3dbd14a",
+    "source/geo3/internal/binary64_rounding.d": "32eab2223ccff40a3c4eea2a1c1cdc5138cc3152404ff9bcc3914a6443d83ffb",
+    "source/geo3/internal/dyadic.d": "049dce8410ad2b84ae9897ecc3a38b06d66bb4f70f53a85a5f344b3448ec168d",
+    "source/geo3/internal/expansion.d": "dc12c91323fd93e8c024e34096bd20e85ffa05aac1c0ce3a94a62908757dadbb",
+    "source/geo3/internal/fixed_uint.d": "1006a3bfd64df5135eda5634ba778cc0c320c474b3acb39c345c83f17c796e17",
+    "source/geo3/internal/orientation_dyadic.d": "1f7f906b51cfd118a9e161093b882b6b44edc86c262894c4b9a7148a94ecbd7e",
+    "source/geo3/internal/orientation_expansion.d": "1e32631d0a8c5fa325cdbc0df95610ee98435ab4694c9294a11d846f0633b770",
+    "source/geo3/internal/orientation_filter.d": "2e33662107de967fb0522a05f0a5835f3c1988cb15f4dff33fbd4a020c226591",
+    "source/geo3/internal/orientation_integral.d": "a26a6935ad58c19d10a01cd08c6ba363998acf1a424a96aa420dd521f121c546",
+    "source/geo3/intersection.d": "382e60f3b78fcc47afb641c19cc38a311b85fa3a0d08c2affad8140caf3cda86",
+    "source/geo3/linear_ring_view.d": "9b202924ca982390e6b264c77c3fa490daedc1db4b27cdab5dec87f16f4486e4",
+    "source/geo3/metric.d": "8c3fbcf1753d8df1740947b0121689a4a10d664a5702d9aca9a7d1a1cf651339",
+    "source/geo3/orientation.d": "4b19b5c1e9e72851b3518db42b0b697ff26a5c3a7e88f39a4911a512a6db7c2f",
+    "source/geo3/package.d": "3f8de6e1b9e0b553cff85855f1f09a4c940968106f714d7592d87ddcf5f694d5",
+    "source/geo3/point.d": "b9627fa8ff765462003593b518067ca8618bfb1944d4b33fd254ae6b6f1785e0",
+    "source/geo3/polyline_view.d": "2fbee50eedd2bb05ee4dff6d26d9de799576c253bf333568715bbc7768ddda83",
+    "source/geo3/scalar.d": "afb0185a7ba70339450c4712a82f8a4c53f42aaca14fb722d92b1caf0b0e17a9",
+    "source/geo3/segment.d": "b68166641a050ef84d040d52c76cab89a4f134793b637bde72af430786500d69",
+    "source/geo3/simplification.d": "958d6154c0633c9309f2d63b9455d0ebf3909b74d544ada9b540917fdd2d67f4",
+    "source/geo3/topology_validation.d": "f9b422302c651e0055be60f847423c348fb2329a6b0623bc1d587d7442283068",
+    "source/geo3/vector.d": "71e3922586527020d05c5f2f1e48d9cb22241f97d5c0d66cb79ebb4b1cce9e86"
+  },
+  "compilers": [
+    {
+      "compiler": "dmd-2.111.0",
+      "version": "DMD64 D Compiler v2.111.0\nCopyright (C) 1999-2025 by The D Language Foundation, All Rights Reserved written by Walter Bright\n"
+    },
+    {
+      "compiler": "dmd-2.112.1",
+      "version": "DMD64 D Compiler v2.112.1\nCopyright (C) 1999-2025 by The D Language Foundation, All Rights Reserved written by Walter Bright\n"
+    },
+    {
+      "compiler": "dmd-2.113.0",
+      "version": "DMD64 D Compiler v2.113.0\nCopyright (C) 1999-2026 by The D Language Foundation, All Rights Reserved written by Walter Bright\n"
+    },
+    {
+      "compiler": "ldc-1.41.0",
+      "version": "LDC - the LLVM D compiler (1.41.0):\n  based on DMD v2.111.0 and LLVM 20.1.5\n  built with LDC - the LLVM D compiler (1.41.0)\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: skylake\n  http://dlang.org - http://wiki.dlang.org/LDC\n\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv64     - 64-bit RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    },
+    {
+      "compiler": "ldc-1.42.0",
+      "version": "LDC - the LLVM D compiler (1.42.0):\n  based on DMD v2.112.1 and LLVM 21.1.8\n  built with LDC - the LLVM D compiler (1.42.0)\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: skylake\n  https://dlang.org - https://wiki.dlang.org/LDC\n\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv64     - 64-bit RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    },
+    {
+      "compiler": "ldc-1.43.0",
+      "version": "LDC - the LLVM D compiler (1.43.0):\n  based on DMD v2.113.0 and LLVM 22.1.8\n  built with LDC - the LLVM D compiler (1.43.0)\n  Default target: x86_64-unknown-linux-gnu\n  Host CPU: skylake\n  https://dlang.org - https://wiki.dlang.org/LDC\n\n\n  Registered Targets:\n    aarch64     - AArch64 (little endian)\n    aarch64_32  - AArch64 (little endian ILP32)\n    aarch64_be  - AArch64 (big endian)\n    amdgcn      - AMD GCN GPUs\n    arm         - ARM\n    arm64       - ARM64 (little endian)\n    arm64_32    - ARM64 (little endian ILP32)\n    armeb       - ARM (big endian)\n    avr         - Atmel AVR Microcontroller\n    bpf         - BPF (host endian)\n    bpfeb       - BPF (big endian)\n    bpfel       - BPF (little endian)\n    hexagon     - Hexagon\n    lanai       - Lanai\n    loongarch32 - 32-bit LoongArch\n    loongarch64 - 64-bit LoongArch\n    mips        - MIPS (32-bit big endian)\n    mips64      - MIPS (64-bit big endian)\n    mips64el    - MIPS (64-bit little endian)\n    mipsel      - MIPS (32-bit little endian)\n    msp430      - MSP430 [experimental]\n    nvptx       - NVIDIA PTX 32-bit\n    nvptx64     - NVIDIA PTX 64-bit\n    ppc32       - PowerPC 32\n    ppc32le     - PowerPC 32 LE\n    ppc64       - PowerPC 64\n    ppc64le     - PowerPC 64 LE\n    r600        - AMD GPUs HD2XXX-HD6XXX\n    riscv32     - 32-bit RISC-V\n    riscv32be   - 32-bit big endian RISC-V\n    riscv64     - 64-bit RISC-V\n    riscv64be   - 64-bit big endian RISC-V\n    sparc       - Sparc\n    sparcel     - Sparc LE\n    sparcv9     - Sparc V9\n    spirv       - SPIR-V Logical\n    spirv32     - SPIR-V 32-bit\n    spirv64     - SPIR-V 64-bit\n    systemz     - SystemZ\n    thumb       - Thumb\n    thumbeb     - Thumb (big endian)\n    ve          - VE\n    wasm32      - WebAssembly 32-bit\n    wasm64      - WebAssembly 64-bit\n    x86         - 32-bit X86: Pentium-Pro and above\n    x86-64      - 64-bit X86: EM64T and AMD64\n    xcore       - XCore\n    xtensa      - Xtensa 32\n"
+    }
+  ]
+}
