@@ -1,0 +1,200 @@
+[
+  {
+    "compiler": "dmd-2.111.0",
+    "command": [
+      "dub-dlang-baseline",
+      "test",
+      "--compiler=dmd-2.111.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.111.0-0.log"
+  },
+  {
+    "compiler": "dmd-2.111.0",
+    "command": [
+      "bash",
+      "tests/compile-negative/run.sh",
+      "dmd-2.111.0"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.111.0-1.log"
+  },
+  {
+    "compiler": "dmd-2.111.0",
+    "command": [
+      "dub-dlang-baseline",
+      "build",
+      "--build=release",
+      "--compiler=dmd-2.111.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.111.0-2.log"
+  },
+  {
+    "compiler": "dmd-2.112.1",
+    "command": [
+      "dub-dlang-baseline",
+      "test",
+      "--compiler=dmd-2.112.1",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.112.1-0.log"
+  },
+  {
+    "compiler": "dmd-2.112.1",
+    "command": [
+      "bash",
+      "tests/compile-negative/run.sh",
+      "dmd-2.112.1"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.112.1-1.log"
+  },
+  {
+    "compiler": "dmd-2.112.1",
+    "command": [
+      "dub-dlang-baseline",
+      "build",
+      "--build=release",
+      "--compiler=dmd-2.112.1",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.112.1-2.log"
+  },
+  {
+    "compiler": "dmd-2.113.0",
+    "command": [
+      "dub-dlang-baseline",
+      "test",
+      "--compiler=dmd-2.113.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.113.0-0.log"
+  },
+  {
+    "compiler": "dmd-2.113.0",
+    "command": [
+      "bash",
+      "tests/compile-negative/run.sh",
+      "dmd-2.113.0"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.113.0-1.log"
+  },
+  {
+    "compiler": "dmd-2.113.0",
+    "command": [
+      "dub-dlang-baseline",
+      "build",
+      "--build=release",
+      "--compiler=dmd-2.113.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "dmd-2.113.0-2.log"
+  },
+  {
+    "compiler": "ldc-1.41.0",
+    "command": [
+      "dub-dlang-baseline",
+      "test",
+      "--compiler=ldc-1.41.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.41.0-0.log"
+  },
+  {
+    "compiler": "ldc-1.41.0",
+    "command": [
+      "bash",
+      "tests/compile-negative/run.sh",
+      "ldc-1.41.0"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.41.0-1.log"
+  },
+  {
+    "compiler": "ldc-1.41.0",
+    "command": [
+      "dub-dlang-baseline",
+      "build",
+      "--build=release",
+      "--compiler=ldc-1.41.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.41.0-2.log"
+  },
+  {
+    "compiler": "ldc-1.42.0",
+    "command": [
+      "dub-dlang-baseline",
+      "test",
+      "--compiler=ldc-1.42.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.42.0-0.log"
+  },
+  {
+    "compiler": "ldc-1.42.0",
+    "command": [
+      "bash",
+      "tests/compile-negative/run.sh",
+      "ldc-1.42.0"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.42.0-1.log"
+  },
+  {
+    "compiler": "ldc-1.42.0",
+    "command": [
+      "dub-dlang-baseline",
+      "build",
+      "--build=release",
+      "--compiler=ldc-1.42.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.42.0-2.log"
+  },
+  {
+    "compiler": "ldc-1.43.0",
+    "command": [
+      "dub-dlang-baseline",
+      "test",
+      "--compiler=ldc-1.43.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.43.0-0.log"
+  },
+  {
+    "compiler": "ldc-1.43.0",
+    "command": [
+      "bash",
+      "tests/compile-negative/run.sh",
+      "ldc-1.43.0"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.43.0-1.log"
+  },
+  {
+    "compiler": "ldc-1.43.0",
+    "command": [
+      "dub-dlang-baseline",
+      "build",
+      "--build=release",
+      "--compiler=ldc-1.43.0",
+      "--force"
+    ],
+    "returncode": 0,
+    "log": "ldc-1.43.0-2.log"
+  }
+]

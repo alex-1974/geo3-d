@@ -1,0 +1,11 @@
+compiler: ldc-1.41.0
+LDC - the LLVM D compiler (1.41.0):
+  based on DMD v2.111.0 and LLVM 20.1.5
+  built with LDC - the LLVM D compiler (1.41.0)
+
+PASS positive: polyline
+PASS negative: polyline rejected
+PASS positive: ring
+PASS negative: ring rejected
+
+lifetime compile-negative failures: 0

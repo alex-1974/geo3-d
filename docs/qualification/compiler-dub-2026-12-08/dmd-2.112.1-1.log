@@ -1,0 +1,10 @@
+compiler: dmd-2.112.1
+DMD64 D Compiler v2.112.1
+Copyright (C) 1999-2025 by The D Language Foundation, All Rights Reserved written by Walter Bright
+
+PASS positive: polyline
+PASS negative: polyline rejected
+PASS positive: ring
+PASS negative: ring rejected
+
+lifetime compile-negative failures: 0
